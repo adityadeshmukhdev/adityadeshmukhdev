@@ -1,4 +1,4 @@
-this is my github readme very basic version i want to add many thing like github analytics ,contribustion activity graph, total repos, stars got ,contribution streak,  commit graph ,featured project and improve this github readme.md for my profile adityadeshmukhdev  to look cool and beatifual\<h1 align="center">Hi 👋, I'm Aditya Deshmukh</h1>
+Hi 👋, I'm Aditya Deshmukh</h1>
 <h3 align="center">Full Stack Developer</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=adityadeshmukhdev&label=Profile%20views&color=0e75b6&style=flat" alt="adityadeshmukhdev" /> </p>
